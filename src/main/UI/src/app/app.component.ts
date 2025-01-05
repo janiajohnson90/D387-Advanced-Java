@@ -42,7 +42,7 @@ export class AppComponent implements OnInit{
     // localhost:8080/welcome/?lang=fr-CA
     this.welcomeMessageFre$ = this.httpClient.get(this.baseURL + "/welcome/?lang=fr-CA", {responseType: "text"})
 
-
+    this.presentationTimes$ = this.httpClient.get(this.baseURL + "/presentation", {responseType: "text"})
 
     this.roomsearch= new FormGroup({
       checkin: new FormControl(' '),
