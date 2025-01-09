@@ -9,7 +9,7 @@ import org.springframework.http.HttpStatus;
 
 import java.util.Locale;
 
-@CrossOrigin(origins = "http://localhost:4200")
+@CrossOrigin
 @RestController
 public class WelcomeMessageController {
 
